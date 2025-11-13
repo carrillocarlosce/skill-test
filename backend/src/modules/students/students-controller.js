@@ -39,7 +39,7 @@ const buildStudentPayload = (body, userId) => {
 const handleGetAllStudents = asyncHandler(async (req, res) => {
   const payload = {
     name: req.query.name,
-    className: req.query.class,
+    classId: req.query.class,
     section: req.query.section,
     roll: req.query.roll,
   };
